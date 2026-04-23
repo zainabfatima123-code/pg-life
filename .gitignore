@@ -1,0 +1,28 @@
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+error_log
+
+# Environment variables
+.env
+.env.local
+
+# XAMPP / Apache specific
+.htaccess (if you want to ignore it)
+
+# We are not ignoring the whole react-app because we want to commit the source code.
+# The react-app directory already has its own .gitignore which will ignore node_modules and build.
